@@ -1,0 +1,2 @@
+# TODO: vložit řádek z AdMob (Apps > View all apps > app-ads.txt), např.:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
