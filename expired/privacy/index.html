@@ -1,14 +1,143 @@
 <!DOCTYPE html>
 <html lang="cs">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Expired! – Zásady ochrany osobních údajů</title>
-  <link rel="alternate" hreflang="en" href="/expired/privacy/en/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://kdapps.cz/expired/privacy/">
+<link rel="alternate" hreflang="en" href="https://kdapps.cz/expired/privacy/en/">
+<title>Expired! – Zásady ochrany osobních údajů</title>
+<style>
+  :root { --accent: #127475; --text: #1D1F24; --muted: #6B6F78; --bg: #F4F2EE; --card: #FFFFFF; --line: #ECEAE5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --accent: #2EA3A0; --text: #ECEDEF; --muted: #9A9EA7; --bg: #121316; --card: #1E2024; --line: #2E3035; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  .card { background: var(--card); border-radius: 20px; padding: 28px 24px; border: 1px solid var(--line); }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+  .brand { font-weight: 800; font-size: 22px; color: var(--accent); }
+  .lang a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 0 0 6px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 22px; }
+  .muted { color: var(--muted); font-size: 14px; }
+  .summary { border-left: 4px solid var(--accent); padding: 4px 0 4px 16px; margin: 20px 0; }
+  a { color: var(--accent); }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 4px 0 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+</style>
 </head>
 <body>
-  <p><a href="/expired/privacy/en/">English</a></p>
-  <h1>Zásady ochrany osobních údajů – Expired!</h1>
-  <!-- TODO: text zásad -->
+<main>
+  <header>
+    <span class="brand">Expired!</span>
+    <span class="lang">Čeština · <a href="en/" hreflang="en">English</a></span>
+  </header>
+  <div class="card">
+    <h1>Zásady ochrany osobních údajů</h1>
+    <p class="muted">Aplikace Expired! pro Android · platné od 3. 12. 2026</p>
+
+    <div class="summary">
+      <p><strong>Ve zkratce:</strong> Expired! nemá účet ani vlastní server. Tvoje položky, fotky,
+      soubory a nastavení zůstávají jen v telefonu a vývojář k nim nemá přístup. Ve verzi zdarma
+      zobrazuje aplikace reklamy od Googlu (AdMob), který při tom zpracovává některé údaje o zařízení.
+      S předplatným Premium se reklamy nenačítají.</p>
+    </div>
+
+    <h2>1. Kdo za aplikaci odpovídá</h2>
+    <p>Správcem osobních údajů je vývojář aplikace:<br>
+    Daniel Kilian, IČO 30329558, Křenová 538/22, 602 00 Brno<br>
+    E-mail: <a href="mailto:expired@kdapps.cz">expired@kdapps.cz</a></p>
+
+    <h2>2. Data, která zůstávají v telefonu</h2>
+    <p>Všechno, co do aplikace zadáš, se ukládá jen do úložiště aplikace v tvém telefonu:</p>
+    <ul>
+      <li>položky (název, datum expirace, upozornění, poznámka) a jejich historie,</li>
+      <li>kategorie, jejich ikony a vlastní obrázky ikon,</li>
+      <li>fotky a soubory připojené k položkám (aplikace si z nich ukládá kopii),</li>
+      <li>nastavení aplikace (jazyk, motiv, čas upozornění apod.),</li>
+      <li>kód zámku aplikace – jen jako solený hash, ze kterého nejde kód zpětně zjistit.</li>
+    </ul>
+    <p>Aplikace tato data nikam neodesílá. Vývojář je nevidí a nemůže je obnovit ani smazat.
+    Upozornění na expirace vytváří přímo telefon, bez serveru.</p>
+
+    <h2>3. Zálohy</h2>
+    <ul>
+      <li><strong>Ruční záloha</strong> (Nastavení → Zálohovat) vytvoří soubor ZIP s databází,
+      nastavením, fotkami, soubory a vlastními ikonami. Kam ho uložíš (telefon, Disk Google…),
+      rozhoduješ ty a za jeho ochranu odpovídá zvolené úložiště.</li>
+      <li><strong>Automatická záloha Androidu</strong> může stejná data (kromě nastavení zámku
+      aplikace) zálohovat do tvého účtu Google. Řídí ji Google podle nastavení tvého telefonu
+      a jde vypnout v systémovém nastavení zálohování.</li>
+    </ul>
+
+    <h2>4. Reklamy ve verzi zdarma (Google AdMob)</h2>
+    <p>Verze zdarma zobrazuje jednu reklamu na hlavní obrazovce. Reklamy dodává služba Google AdMob
+    společnosti Google Ireland Limited. Aplikace ti v Evropském hospodářském prostoru, ve Spojeném
+    království a ve Švýcarsku nejprve zobrazí formulář souhlasu od Googlu, kde zvolíš, zda souhlasíš
+    s personalizovanými reklamami.</p>
+    <p>Sada Google Mobile Ads SDK v aplikaci při tom automaticky zpracovává tyto údaje:</p>
+    <table>
+      <tr><th>Údaj</th><th>Co obsahuje</th></tr>
+      <tr><td>IP adresa</td><td>z ní lze odhadnout přibližnou polohu zařízení</td></tr>
+      <tr><td>Interakce s reklamou</td><td>např. spuštění aplikace, klepnutí a zobrazení reklamy</td></tr>
+      <tr><td>Diagnostické údaje</td><td>např. záznamy o pádech a výkonu</td></tr>
+      <tr><td>Identifikátory zařízení</td><td>reklamní ID Androidu a ID sady aplikací</td></tr>
+    </table>
+    <p>Google je používá k zobrazení a měření reklam, k analytice a k prevenci podvodů;
+    k personalizaci reklam jen s tvým souhlasem. Údaje se přenášejí šifrovaně. Podrobnosti:
+    <a href="https://policies.google.com/technologies/partner-sites">Jak Google používá údaje
+    z aplikací partnerů</a> a <a href="https://policies.google.com/privacy">Zásady ochrany
+    soukromí Google</a>.</p>
+    <p>Svůj souhlas můžeš kdykoli změnit v aplikaci: Nastavení → <strong>Souhlas s reklamami</strong>.
+    Reklamní ID můžeš smazat nebo obnovit v nastavení Androidu (Soukromí → Reklamy).
+    Právním základem je tvůj souhlas (čl. 6 odst. 1 písm. a GDPR) a pro neosobní reklamy
+    oprávněný zájem na financování aplikace (čl. 6 odst. 1 písm. f GDPR).</p>
+    <p>S předplatným Premium se reklamy ani formulář souhlasu nenačítají.</p>
+
+    <h2>5. Předplatné Premium</h2>
+    <p>Předplatné se kupuje a spravuje přes Google Play. Platbu zpracovává Google; vývojář tvoje
+    platební údaje nevidí. Aplikace si od Google Play v telefonu jen ověřuje, zda je předplatné
+    aktivní. Předplatné zrušíš v Google Play (Platby a předplatná).</p>
+
+    <h2>6. Oprávnění</h2>
+    <ul>
+      <li><strong>Oznámení</strong> – připomenutí expirací.</li>
+      <li><strong>Přesné budíky a spuštění po restartu</strong> – aby upozornění přišla včas i po restartu telefonu.</li>
+      <li><strong>Biometrika</strong> – jen pokud si zapneš odemykání aplikace otiskem prstu nebo obličejem.
+      Ověření provádí systém; aplikace k biometrickým údajům nemá přístup.</li>
+      <li><strong>Internet a reklamní ID</strong> – jen pro reklamy ve verzi zdarma.</li>
+    </ul>
+    <p>Fotky a soubory vybíráš systémovým výběrem a fotíš systémovým fotoaparátem; aplikace nemá
+    přístup k ostatním fotkám, souborům ani k poloze.</p>
+
+    <h2>7. Co aplikace nedělá</h2>
+    <p>Nevyžaduje registraci ani účet, nepoužívá vlastní analytiku ani sledování a nikomu neprodává
+    žádná data.</p>
+
+    <h2>8. Děti</h2>
+    <p>Aplikace je určena dospělým (např. rodičům, kteří hlídají věci pro dítě). Není určena dětem
+    a vědomě od nich nezpracovává žádné údaje.</p>
+
+    <h2>9. Jak dlouho se data uchovávají a jak je smazat</h2>
+    <p>Data v telefonu zůstávají, dokud je nesmažeš v aplikaci, nesmažeš data aplikace nebo aplikaci
+    neodinstaluješ. Ruční zálohy smažeš sám. Údaje, které zpracovává Google pro reklamy, se řídí
+    zásadami Googlu.</p>
+
+    <h2>10. Tvoje práva</h2>
+    <p>Podle GDPR máš právo na přístup ke svým údajům, jejich opravu a výmaz, omezení zpracování,
+    přenositelnost, právo vznést námitku a kdykoli odvolat souhlas. Protože vývojář žádné tvoje
+    údaje neuchovává, většinu práv uplatníš přímo v aplikaci (úprava a mazání dat) nebo u Googlu
+    (údaje pro reklamy). S dotazy se obrať na e-mail výše. Máš také právo podat stížnost u Úřadu
+    pro ochranu osobních údajů (<a href="https://uoou.gov.cz">uoou.gov.cz</a>).</p>
+
+    <h2>11. Změny zásad</h2>
+    <p>Když se způsob zpracování změní (např. nová funkce), zásady aktualizujeme na této stránce
+    a změníme datum platnosti nahoře.</p>
+  </div>
+</main>
 </body>
 </html>
